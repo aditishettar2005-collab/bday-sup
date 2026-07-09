@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Aishuuu ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= PAGE 1 ================= -->
+
+    <section class="page active" id="page1">
+
+        <div class="content">
+
+            <h1>🎂 Happy Birthday</h1>
+
+            <h2>Aishuuu ❤️</h2>
+
+            <p>
+                I made something special just for you...
+            </p>
+
+            <button id="startBtn">
+              🎁 Open Your Surprise
+            </button>
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= PAGE 2 ================= -->
+
+    <section class="page" id="page2">
+
+        <div class="content">
+
+            <h1>💌</h1>
+
+            <h2>Dear Aishuuu...</h2>
+
+            <div id="typing"></div>
+
+            <button onclick="nextPage(3)">
+                Continue ➜
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= PAGE 3 ================= -->
+
+    <section class="page" id="page3">
+
+        <div class="content">
+
+            <h1>✨</h1>
+
+            <h2>One More Thing...</h2>
+
+            <p>
+
+                Before you see your surprise...
+
+                Remember...
+
+                You are one of the most amazing people
+                I've ever met. ❤️
+
+            </p>
+
+            <button onclick="nextPage(4)">
+                I'm Ready 💖
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= PAGE 4 ================= -->
+
+    <section class="page" id="page4">
+
+        <div class="content">
+
+            <h1>💖You're Amazing 💖</h1>
+
+            <p>Open every card to discover a special reason!</p>
+
+            <h3 style="color:white; margin-bottom:20px;">
+                Opened <span id="count">0</span>/20
+            </h3>
+
+            <div id="cards" class="cards"></div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= PAGE 5 ================= -->
+
+    <!-- ================= PAGE 5 ================= -->
+
+<section class="page" id="page5">
+
+    <div class="content">
+
+        <h1>📸 Our Beautiful Memories ❤️</h1>
+
+        <div class="slideshow">
+
+            <img id="slidePhoto" src="photo1.jpeg" alt="Memory">
+
+            <p id="photoCaption"></p>
+
+        </div>
+
+        <button id="finalBtn" onclick="nextPage(6)" style="display:none;">
+            One Last Surprise 🎁
+        </button>
+
+    </div>
+
+</section>
+
+
+
+    <!-- ================= PAGE 6 ================= -->
+
+    <section class="page" id="page6">
+
+        <div class="content">
+
+            <h1>🎂 Happy Birthday 🎂</h1>
+
+            <h2>Kotiii ❤️</h2>
+
+            <p>
+
+                Thank you for every laugh,
+                every silly conversation,
+                every unforgettable memory,
+                every guidance of urs,
+                Thank you for everthing u are with me.
+
+                I hope this birthday fills your life
+                with happiness, success,
+                love and lots of beautiful moments.
+
+                Never stop smiling because
+                your smile makes everyone around you happy.
+
+                Stay the wonderful person you are.
+
+                Love you Much!!
+
+                Happy Birthday once again my lovely sweety babyyyy! ❤️
+
+            </p>
+
+            <h2 style="font-family:cursive;color:white;">
+                With Lots of Love,<br>
+                Aditi ❤️
+            </h2>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= MUSIC ================= -->
+
+    <audio id="music" loop>
+   <source src="nastelbom-happy-birthday-471481.mp3" type="audio/mpeg">
+</audio>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
